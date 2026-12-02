@@ -731,7 +731,7 @@ PaymentProcessingService
 
 ---
 
-####🎯 **3) 포인트 후원(POINT Donation) 흐름**
+#### 🎯 **3) 포인트 후원(POINT Donation) 흐름**
 
 > 포인트(지갑 잔액)으로 후원하는 경우, external PG 없이 서버 내부만으로 처리되는 흐름입니다.
 > Transaction(PAYMENT) + Wallet 차감 + Donation COMPLETED 까지 한 번에 처리됩니다.
